@@ -163,3 +163,7 @@ h1{font-size:clamp(2.35rem,9.5vw,3.1rem)}
 nav{gap:12px}
 .quick .btn{flex:1 1 auto;text-align:center}
 }
+.fact-in-today{border-radius:18px;padding:22px 26px;margin:18px 0 26px;box-shadow:0 10px 30px rgba(15,23,42,.08)}
+.fact-in-today h2{font-size:1.35rem}
+.fact-in-today #fact-text{font-size:1.12rem}
+.fact-in-today .small{margin:8px 0 0}
